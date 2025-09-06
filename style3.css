@@ -1,0 +1,128 @@
+body {
+  margin: 0;
+  background: linear-gradient(-45deg, #0a0a0a, #111, #0f2027, #1a1a1a);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+h1 {
+  text-align: center;
+  margin: 30px 0;
+  color: aqua;
+  text-shadow: 0 0 15px rgba(0, 247, 255, 0.8);
+}
+
+.projects {
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+  padding: 40px;
+  flex-wrap: wrap;
+}
+
+.card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 350px;
+  height: 300px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 15px;
+  overflow: hidden;
+  cursor: pointer;
+  box-shadow: 0 4px 15px aqua;
+  transition: transform 0.3s ease, width 0.3s ease, height 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  width: 400px;
+  height: 350px;
+}
+
+.overlay {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+}
+
+.overlay h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: bold;
+  color: #00ffff;
+  text-shadow: 0 0 15px rgba(0, 247, 255, 0.8);
+  transition: all 0.4s ease;
+}
+
+.card:hover .overlay h3 {
+  transform: translateX(120%);
+  color: black;
+  text-shadow: none;
+}
+
+.details {
+  position: absolute;
+  top: 0;
+  right: -100%;
+  width: 50%;
+  height: 100%;
+  background: #ffffff;
+  padding: 20px;
+  box-shadow: -4px 0 10px rgba(0, 0, 0, 0.929);
+  border-radius: 15px 0 0 15px;
+  transition: right 0.4s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.card:hover .details {
+  right: 0;
+}
+
+.details p {
+  margin: 10px 0;
+  font-size: 14px;
+  color: rgba(0, 0, 0, 0.929);
+}
+
+.buttons {
+  margin-top: 15px;
+}
+
+.buttons a {
+  display: inline-block;
+  margin: 5px;
+  padding: 8px 15px;
+  background: #0077ff;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: background 0.2s ease;
+}
+
+.buttons a:hover {
+  background: #005fcc;
+}
+
+button {
+  display: block;
+  margin: 20px auto;
+  padding: 10px 20px;
+  background: #0077ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.2s ease;
+}

@@ -1,0 +1,127 @@
+body {
+  margin: 0;
+  background: linear-gradient(-45deg, #0a0a0a, #111, #0f2027, #1a1a1a);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+.title {
+  font-size: 3em;
+  text-align: center;
+  color: aqua;
+  text-shadow: 0 0 15px rgba(0, 247, 255, 0.8);
+  margin-bottom: 40px;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+.skill-category {
+  margin-bottom: 40px;
+  text-align: center;
+  animation: fadeInUp 1s ease-in-out;
+}
+
+.skill-category h2 {
+  color: cyan;
+  margin-top: 10px;
+  font-size: 1.8em;
+}
+
+.icon {
+  font-size: 2.8em;
+  color: #00ffff;
+  margin-bottom: 10px;
+  transition: transform 0.3s ease;
+}
+
+.skill-category:hover .icon {
+  transform: scale(1.2) rotate(5deg);
+}
+
+.skills-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 15px;
+  gap: 20px;
+}
+
+.skill-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #111;
+  border: 1px solid cyan;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 8px #00ffff33;
+  transition: all 0.3s ease;
+  width: 120px;
+}
+
+.skill-item i,
+.skill-item img {
+  font-size: 2.5em;
+  margin-bottom: 8px;
+}
+
+.skill-item img.custom-icon {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.skill-item:hover {
+  background-color: cyan;
+  color: black;
+  transform: translateY(-5px);
+}
+
+.skill-item:hover span {
+  color: black;
+}
+
+.back-button {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.back-button button {
+  background-color: transparent;
+  color: cyan;
+  border: 2px solid cyan;
+  padding: 10px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease-in-out;
+}
+
+.back-button button:hover {
+  background-color: cyan;
+  color: black;
+  box-shadow: 0 0 10px cyan, 0 0 20px cyan;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
