@@ -116,13 +116,19 @@ h1 {
 
 button {
   display: block;
-  margin: 20px auto;
+  margin: 30px auto;
   padding: 10px 20px;
-  background: #0077ff;
-  color: white;
-  border: none;
+  font-size: 1rem;
+  color: #00f7ff;
+  background: #111;
+  border: 2px solid #00f7ff;
   border-radius: 8px;
   cursor: pointer;
-  font-size: 16px;
-  transition: background 0.2s ease;
+  transition: background 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+}
+
+button:hover {
+  background: #00f7ff;
+  color: #111;
+  box-shadow: 0 0 15px rgba(0, 247, 255, 0.8);
 }
