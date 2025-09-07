@@ -210,3 +210,46 @@ body {
   color: aqua;
   text-shadow: 0 0 15px rgba(0, 247, 255, 0.8);
 }
+.top-right {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  text-align: right;
+  z-index: 1000;
+}
+
+#clock {
+  color: aqua;
+  font-size: 1.1rem;
+  font-family: monospace;
+  text-shadow: 0 0 15px rgba(0, 247, 255, 0.8);
+  margin-bottom: 8px;
+}
+
+.top-left {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  text-align: left;
+  z-index: 1000;
+}
+
+.console-btn {
+  display: inline-block;
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: aqua;
+  cursor: pointer;
+  text-shadow: 0 0 15px rgba(0, 247, 255, 0.8);
+  transition: transform 0.2s ease;
+  border: 2px solid aqua;
+  padding: 8px 15px;
+  border-radius: 8px;
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.console-btn:hover {
+  transform: scale(1.2);
+  background: aqua;
+  color: black;
+}

@@ -6,8 +6,41 @@
     <title>Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
+<script>
+function updateClock() {
+  let now = new Date();
+  let hours = now.getHours();
+  let minutes = now.getMinutes();
+  let seconds = now.getSeconds();
+  let ampm = hours >= 12 ? 'PM' : 'AM';
+  hours = hours % 12 || 12;
+  if (minutes < 10) minutes = "0" + minutes;
+  if (seconds < 10) seconds = "0" + seconds;
+  
+  let day = now.toLocaleDateString('en-US', { weekday: 'short' });
+  let date = now.toLocaleDateString('en-US', { day: '2-digit', month: 'short' });
+
+  document.getElementById('clock').textContent =
+    `${hours}:${minutes}:${seconds} ${ampm} | ${day}, ${date}`;
+}
+setInterval(updateClock, 1000);
+updateClock();
+</script>
+<script>
+function showMessage() {
+  alert("Hello Recruiter 👋\nWelcome to my Portfolio!");
+  console.log("%c👋 Hello Recruiter! Thanks for checking my portfolio.", 
+              "color: cyan; font-size: 16px; font-weight: bold;");
+}
+</script>
 <body>
-    <h1></h1>
+<div class="top-right">
+  <div id="clock"></div>
+</div>
+<div class="top-left">
+  <div id="console"></div>
+  <div class="console-btn" onclick="showMessage()">>_</div>
+</div>
     <h1 class="header1">Welcome to My Portfolio</h1>
     <p class="subtitle">Hi, I'm Suvankar — a passionate AI & Robotics enthusiast building smart and meaningful tech solutions.</p>
     <h1 class="header2">
