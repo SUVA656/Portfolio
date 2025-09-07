@@ -99,3 +99,22 @@ body {
   line-height: 1.6;
   color: #ddd;
 }
+
+button {
+  display: block;
+  margin: 30px auto;
+  padding: 10px 20px;
+  font-size: 1rem;
+  color: #00f7ff;
+  background: #111;
+  border: 2px solid #00f7ff;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+}
+
+button:hover {
+  background: #00f7ff;
+  color: #111;
+  box-shadow: 0 0 15px rgba(0, 247, 255, 0.8);
+}
