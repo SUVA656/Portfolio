@@ -28,7 +28,16 @@ updateClock();
 </script>
 <script>
 function showMessage() {
-  alert("Hello Recruiter 👋\nWelcome to my Portfolio!");
+  const bubble = document.getElementById('message-bubble');
+  
+  bubble.style.opacity = '1';
+  bubble.style.transform = 'translateY(-50%) translateX(0)';
+
+  setTimeout(() => {
+    bubble.style.opacity = '0';
+    bubble.style.transform = 'translateY(-50%) translateX(-10px)';
+  }, 3000);
+  
   console.log("%c👋 Hello Recruiter! Thanks for checking my portfolio.", 
               "color: cyan; font-size: 16px; font-weight: bold;");
 }
@@ -38,8 +47,10 @@ function showMessage() {
   <div id="clock"></div>
 </div>
 <div class="top-left">
-  <div id="console"></div>
   <div class="console-btn" onclick="showMessage()">>_</div>
+  <div id="message-bubble" class="message-bubble">
+    Hello Recruiter 👋 Thanks for checking my portfolio!
+  </div>
 </div>
     <h1 class="header1">Welcome to My Portfolio</h1>
     <p class="subtitle">Hi, I'm Suvankar — a passionate AI & Robotics enthusiast building smart and meaningful tech solutions.</p>
